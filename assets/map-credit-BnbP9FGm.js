@@ -1,0 +1,3 @@
+;!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="1453a10c-39ae-4df8-8881-fdd2078482b5",e._sentryDebugIdIdentifier="sentry-dbid-1453a10c-39ae-4df8-8881-fdd2078482b5")}catch(e){}}();
+import{t as e}from"./jsx-runtime-DvfUz4Ce.js";var t=e();function n(){return t.jsxs(`small`,{className:`map-credit muted`,children:[t.jsx(`a`,{href:`https://www.openmaptiles.org/`,children:`© OpenMapTiles`}),` `,t.jsx(`a`,{href:`https://www.openstreetmap.org/copyright`,children:`© OpenStreetMap`})]})}export{n as t};
+//# debugId=1453a10c-39ae-4df8-8881-fdd2078482b5

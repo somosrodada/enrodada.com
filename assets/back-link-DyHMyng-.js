@@ -1,0 +1,3 @@
+;!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="c29ce8e6-976a-4497-bb4b-f1d3e11438e7",e._sentryDebugIdIdentifier="sentry-dbid-c29ce8e6-976a-4497-bb4b-f1d3e11438e7")}catch(e){}}();
+import{n as e}from"./lib-Boooe_js.js";import{t}from"./icons-Ch3Klzwz.js";import{t as n}from"./jsx-runtime-DvfUz4Ce.js";var r=n();function i({to:n,children:i}){return r.jsxs(e,{className:`back-link`,to:n,children:[r.jsx(t,{name:`back`}),i]})}export{i as t};
+//# debugId=c29ce8e6-976a-4497-bb4b-f1d3e11438e7
