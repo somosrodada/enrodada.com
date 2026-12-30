@@ -49,12 +49,14 @@ async function page(event) {
   const saved = await caches.match('/');
   try {
     const response = await patient(event.request, saved);
-    // GitHub Pages contesta 404 en todas las direcciones menos la portada, aunque da la página buena.
+    // GitHub Pages contesta 404 en las direcciones que no son un archivo, aunque da la página buena.
     if (saved && (response.ok || response.status === 404)) {
       const copy = response.clone();
       const before = saved.clone();
       event.waitUntil(
-        Promise.all([copy.text(), before.text()]).then(([now, then]) => now !== then && saveShell()),
+        Promise.all([copy.text(), before.text()]).then(
+          ([now, then]) => filesOf(now) !== filesOf(then) && saveShell(),
+        ),
       );
     }
     return response;
@@ -63,6 +65,9 @@ async function page(event) {
     throw error;
   }
 }
+
+/** Los archivos que pide una página. El resto cambia de una ruta a otra, y no por eso hay una versión nueva. */
+const filesOf = (html) => String(html.match(/\/assets\/[^"]+/g));
 
 /** Las direcciones de las teselas llevan la fecha del mapa. Se guardan sin ella, igual que en src/offline-map.ts. */
 const keyOf = (url) => url.href.replace(/\/planet\/[^/]+\//, '/planet/');
