@@ -1,0 +1,3 @@
+;!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="665dac0f-8844-4200-92a8-2e932f31d4a0",e._sentryDebugIdIdentifier="sentry-dbid-665dac0f-8844-4200-92a8-2e932f31d4a0")}catch(e){}}();
+var e=`rodada.drawing`;function t(t){let n=JSON.parse(localStorage.getItem(e)??`null`);return n?.person===t?n:null}function n(t){try{localStorage.setItem(e,JSON.stringify(t))}catch{}}var r=()=>localStorage.removeItem(e);export{n,t as r,r as t};
+//# debugId=665dac0f-8844-4200-92a8-2e932f31d4a0
