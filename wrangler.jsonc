@@ -1,0 +1,11 @@
+// Con esto sirve Cloudflare la web, desde el repositorio público. No lleva ninguna clave.
+{
+  "name": "enrodada",
+  "compatibility_date": "2027-01-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "prueba.enrodada.com", "custom_domain": true },
+    // No hace nada mientras el registro del dominio no pase por Cloudflare (la nube naranja).
+    { "pattern": "enrodada.com/*", "zone_name": "enrodada.com" }
+  ]
+}

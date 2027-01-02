@@ -1,0 +1,5 @@
+# Google lee este archivo para saber que la web es nuestra. Cloudflare quita el «.html» con una redirección, y aquí no vale.
+/google33689d519ae53881.html /google33689d519ae53881 200
+# Los dibujos del mapa en los móviles. También los manda a otra dirección, por la arroba, y es una vuelta más en cada mapa.
+/mapa/iconos@2x.json /mapa/iconos%402x.json 200
+/mapa/iconos@2x.png /mapa/iconos%402x.png 200

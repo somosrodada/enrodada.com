@@ -1,0 +1,21 @@
+# «no-transform» impide que Cloudflare meta en las páginas su medición de visitas. A cambio van sin comprimir: son 8 KB.
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+# Lo que no son páginas, comprimido. Los de assets/ no cambian nunca, pero no se les pone un plazo largo: al publicar,
+# uno nuevo puede dar 404 unos segundos, y el navegador se quedaría con ese 404.
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/assets.json
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/mapa/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/vehiculos.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+https://prueba.enrodada.com/*
+  X-Robots-Tag: noindex

@@ -1,0 +1,3 @@
+;!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="a90a2e09-6132-451a-be58-574b70698ccb",e._sentryDebugIdIdentifier="sentry-dbid-a90a2e09-6132-451a-be58-574b70698ccb")}catch(e){}}();
+import{gr as e}from"./src-Bzbn7utd.js";import{i as t,n}from"./jsx-runtime-DvfUz4Ce.js";import{n as r}from"./db-91dvc4YT.js";import{n as i,r as a}from"./session-tw7UzM3P.js";var o=t(n(),1),s=[];function c(){let t=i(`clubs`),n=a()?.id,[c,l]=o.useState(s);return o.useEffect(()=>{t&&n&&e(r).then(l,()=>{})},[t,n]),c}export{c as t};
+//# debugId=a90a2e09-6132-451a-be58-574b70698ccb

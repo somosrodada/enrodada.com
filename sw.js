@@ -49,7 +49,7 @@ async function page(event) {
   const saved = await caches.match('/');
   try {
     const response = await patient(event.request, saved);
-    // GitHub Pages contesta 404 en las direcciones que no son un archivo, aunque da la página buena.
+    // Donde está la web contesta 404 en las direcciones que no son un archivo, aunque da la página buena.
     if (saved && (response.ok || response.status === 404)) {
       const copy = response.clone();
       const before = saved.clone();
